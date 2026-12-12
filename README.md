@@ -136,3 +136,7 @@ pytest -v                       # 265 tests, including the concurrency tests
 ## Next
 
 Transition phase (`v1.0`): deployment and feedback from real players.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
