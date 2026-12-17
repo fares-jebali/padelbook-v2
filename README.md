@@ -4,7 +4,7 @@
 
 Built for the *Unified Process & Agile approaches* course at INSAT by a team of 6, following the Unified Process and 2TUP (TP1), then Scrum with Jira (TP2). Each milestone is a Git tag: `v0.0-inception`, `v0.1-elaboration`, `v0.2-construction`, `v0.2.1-2tup`, `v0.3-construction`.
 
-![CI](https://github.com/faressjebali/padelbook-v2/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/fares-jebali/padelbook-v2/actions/workflows/ci.yml/badge.svg)
 
 ## The problem
 
@@ -61,7 +61,7 @@ A scheduler (`app/planificateur.py`) cancels open games with no decision at H-2.
 | Member | Scrum role | GitHub |
 |---|---|---|
 | Idriss Rebah | Product Owner | [@idrissrb](https://github.com/idrissrb) |
-| Fares Jebali | Scrum Master | [@faressjebali](https://github.com/faressjebali) |
+| Fares Jebali | Scrum Master | [@fares-jebali](https://github.com/fares-jebali) |
 | Ala Bouzidi | Developer | [@Ala-Bouzidi](https://github.com/Ala-Bouzidi) |
 | Rayen Guedri | Developer | [@RayenGuedrii](https://github.com/RayenGuedrii) |
 | Khalil Chikhaoui | Developer | [@khalilchikhaoui00](https://github.com/khalilchikhaoui00) |
